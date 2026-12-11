@@ -7,8 +7,8 @@ studio.
 
 - **Backend:** Node.js + TypeScript + Express + MongoDB (Mongoose)
 - **Frontend:** React 18 + React Router + Tailwind CSS (plain JSX, as requested)
-- **Tests:** 111 passing backend tests against a real ephemeral MongoDB replica set
-- **Coverage:** 92.48% statements / 71.42% branches / 95.45% functions / 92.77% lines
+- **Tests:** 114 passing backend tests against a real ephemeral MongoDB replica set
+- **Coverage:** 92.64% statements / 71.18% branches / 95.73% functions / 92.92% lines
 
 > The system deliberately uses real MongoDB transactions. A standalone `mongod` will **not** work;
 > use MongoDB Atlas or a local replica set.
@@ -44,7 +44,8 @@ studio.
   cancel-safe.
 - Book a number of seats in a modal with live seat availability and total price.
 - Idempotent booking requests (`Idempotency-Key`) prevent accidental double reservations.
-- View all bookings, filter by status, search locally, and see summary metrics.
+- View upcoming, past, and cancelled bookings with event details and cancellation dates; search
+  history locally.
 - Cancel a confirmed booking before the event starts; seats return to inventory exactly once.
 
 ### Administrators
@@ -55,7 +56,8 @@ studio.
 - Add inventory in bulk while keeping total capacity consistent.
 - Delete events, blocked automatically while confirmed bookings exist.
 - Include past events in the catalogue search.
-- See live catalogue metrics: events, seats sold, bookable events, sold-out events.
+- See live catalogue and booking metrics: total and cancelled bookings, available seats, and
+  event-level booking counts.
 
 ### Experience
 
@@ -213,9 +215,10 @@ Edit `backend/.env`:
 node -e "console.log(require('crypto').randomBytes(48).toString('base64url'))"
 ```
 
-- `ADMIN_EMAIL` / `ADMIN_PASSWORD` — optional bootstrap admin. On first boot Eventide creates the
-  admin only if the email is unused. If the email already belongs to a non-admin account, startup
-  aborts rather than silently elevating it.
+- `ADMIN_EMAIL` / `ADMIN_PASSWORD` — optional bootstrap admin; both are blank in the example. Set
+  both to unique values if you need an admin account. On first boot Eventide creates the admin only
+  if the email is unused. If the email already belongs to a non-admin account, startup aborts rather
+  than silently elevating it.
 
 The front end defaults to `http://localhost:4000/api`. To point elsewhere, copy
 `frontend/.env.example` to `frontend/.env` and set `VITE_API_URL`.
@@ -229,8 +232,8 @@ npm run dev:backend     # http://localhost:4000
 npm run dev:frontend    # http://localhost:5173
 ```
 
-Open <http://localhost:5173>. Sign in with the bootstrap admin from `.env`, or register a normal
-member account.
+Open <http://localhost:5173>. If bootstrap admin credentials are configured in `.env`, use them;
+otherwise register a normal member account.
 
 ### 4. Production build
 
@@ -273,7 +276,8 @@ npm run dev:backend
 npm run dev:frontend
 ```
 
-Demo admin credentials: `admin@eventide.dev` / `AdminPass123!`.
+These demo credentials are for the disposable local database only: `admin@eventide.dev` /
+`AdminPass123!`. Never reuse them outside the local demo.
 
 The seed creates ten events relative to the moment it runs, including one sold-out event and one past
 event (visible in the admin studio when "Include past events" is on). Bookings you create are real and
@@ -348,6 +352,7 @@ role, which is read from the database on every request (never trusted from the t
 | --- | --- | --- | --- |
 | `GET` | `/events` | member | Bare array of upcoming events, soonest first |
 | `GET` | `/events/search` | member | Bare array with filters; strict query schema |
+| `GET` | `/events/admin/stats` | admin | Dashboard totals and per-event booking/inventory statistics |
 | `POST` | `/events` | admin | Create an event |
 | `PUT` | `/events/:id` | admin | Partial update |
 | `DELETE` | `/events/:id` | admin | Delete an event (`204`) |
@@ -436,6 +441,11 @@ different payload returns `409 IDEMPOTENCY_CONFLICT`.
 The event snapshot is frozen at booking time. Later price, name or venue changes do not rewrite
 history.
 
+The admin dashboard endpoint returns a `summary` with total events, bookings, confirmed and
+cancelled bookings, confirmed tickets, available seats, and capacity. Its `eventStats` array includes
+booking and cancellation counts, confirmed tickets, capacity, and current seats available for each
+event.
+
 ### Status codes and error codes
 
 | Status | When |
@@ -516,7 +526,7 @@ These are enforced in services, repositories and database constraints — not on
 ### Commands
 
 ```bash
-npm test                 # 111 tests, all integration + unit
+npm test                 # 114 tests, all integration + unit
 npm run test:coverage    # same, with coverage report in backend/coverage/
 ```
 
@@ -529,9 +539,10 @@ database. Tests run with `--runInBand` because the replica set is shared within 
 | Suite | Focus |
 | --- | --- |
 | `tests/integration/auth.test.ts` | Registration, role stripping, duplicate emails, validation, login enumeration resistance, tokens, admin bootstrap |
+| `tests/integration/admin-stats.test.ts` | Admin-only dashboard access, aggregate totals, cancellations, per-event booking and inventory statistics |
 | `tests/integration/events.test.ts` | Create/list/search/update/delete/add-seats, normalization, date and price bounds, strict queries, regex escaping, capacity invariants |
 | `tests/integration/bookings.test.ts` | Booking, price snapshots, past events, last seat, ownership, cancellation, refunds, idempotency |
-| `tests/integration/concurrency.test.ts` | 20 parallel bookings, parallel cancellations, 10 parallel replays, booking vs cancellation, add-seats vs booking, delete vs book, seat correction vs booking |
+| `tests/integration/concurrency.test.ts` | 20 parallel bookings, parallel cancellations, 10 parallel replays, conflicting idempotency payloads, booking vs cancellation, add-seats vs booking, delete vs book, seat correction vs booking |
 | `tests/integration/security.test.ts` | Security headers, CORS, malformed JSON, body limits, prototype pollution, NoSQL operators, alg:none tokens, rate limiting, password-hash leakage, XSS-shaped data |
 | `tests/unit/domain.test.ts` | Money conversion, precision, time boundaries, normalization, search filter composition, limiter, JWT/idempotency hashing |
 
@@ -585,7 +596,7 @@ No other AI tools were used on this assessment.
   demo replica-set/seed scripts, the test suite, and this documentation, following the agreed
   contract. I directed scope, stack constraints (only the approved stack plus the minimal libraries
   listed in the project layout), and business-rule interpretations where the PDF is ambiguous.
-- **Testing and debugging.** AI drafted and then executed the backend tests (111 tests against a
+- **Testing and debugging.** AI drafted and then executed the backend tests (114 tests against a
   real ephemeral MongoDB replica set, including a concurrency suite), production builds, and live
   end-to-end API/browser checks. Failures found this way — transaction requirements, idempotency
   races, seat-correction capacity drift, a frontend sold-out label bug — were fixed and re-verified.

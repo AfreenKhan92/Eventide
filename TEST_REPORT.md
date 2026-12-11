@@ -1,7 +1,7 @@
 # Eventide Test Report
 
 **Project:** Eventide — Event Ticket Booking System
-**Date:** 2026-12-11
+**Date:** 2026-12-12
 **Environment:** Windows 11 (win32), Node.js 22.19.0, npm 10.9.3
 **Database for tests:** MongoDB 7.0.24, one-node replica set via `mongodb-memory-server` 10.4.3
 **Test runner:** Jest 29.7.0 + ts-jest 29.2.5 + Supertest 7.0.0
@@ -15,15 +15,15 @@
 | Backend type check | `npx tsc --noEmit -p backend/tsconfig.json` | ✅ passed, no diagnostics |
 | Backend production build | `npm run build --workspace backend` | ✅ passed |
 | Frontend production build | `npm run build --workspace frontend` | ✅ passed, 59 modules |
-| Backend test suite | `npm test --workspace backend` | ✅ **111 / 111 passing** |
+| Backend test suite | `npm run test:coverage --workspace backend` | ✅ **114 / 114 passing** |
 | Coverage thresholds | `npm run test:coverage --workspace backend` | ✅ all thresholds met |
-| Live browser E2E | manual, against demo replica set | ✅ all flows passed, 0 console errors |
+| Live browser E2E | manual, against demo replica set | Previously passed; not rerun for this change |
 
 ```
-Test Suites: 6 passed, 6 total
-Tests:       111 passed, 111 total
+Test Suites: 7 passed, 7 total
+Tests:       114 passed, 114 total
 Snapshots:   0 total
-Time:        ~36 s
+Time:        ~72 s
 ```
 
 The suite uses a **real ephemeral MongoDB replica set**, not a mock. Every test connects Mongoose to
@@ -38,11 +38,12 @@ because booking and cancellation use multi-document transactions.
 | --- | ---: | --- |
 | `tests/unit/domain.test.ts` | 17 | Money conversion/precision, time boundaries, normalization, search filter composition, rate limiter, JWT and idempotency hashing |
 | `tests/integration/auth.test.ts` | 16 | Registration, role escalation resistance, duplicate email, validation details, password length, default names, login, `/me`, token failures, bootstrap admin |
+| `tests/integration/admin-stats.test.ts` | 2 | Admin-only access, aggregate totals, cancellations, per-event booking and inventory statistics |
 | `tests/integration/events.test.ts` | 35 | Create, list, search (including 10 parameterized validation cases), update, delete, add seats |
 | `tests/integration/bookings.test.ts` | 22 | Booking, snapshots, past events, last seat, ownership, cancellation, refunds, idempotency (including 8 parameterized ticket-count cases) |
-| `tests/integration/concurrency.test.ts` | 7 | High-contention races and invariants |
+| `tests/integration/concurrency.test.ts` | 8 | High-contention races, idempotency payload conflicts and inventory invariants |
 | `tests/integration/security.test.ts` | 14 | Headers, CORS, malformed input, prototype pollution, NoSQL operators, token forgery, rate limiting, leakage, XSS-shaped data |
-| **Total** | **111** | |
+| **Total** | **114** | |
 
 ### Parameterized cases
 
@@ -57,27 +58,27 @@ because booking and cancellation use multi-document transactions.
 ## 3. Coverage
 
 ```
-All files               |   92.48 |    71.42 |   95.45 |   92.77
+All files               |   92.64 |    71.18 |   95.73 |   92.92
  src                    |     100 |    74.07 |     100 |     100
- src/config             |   76.47 |       50 |      75 |   81.25
+ src/config             |   76.47 |       60 |      75 |   81.25
  src/db                 |      84 |    83.33 |   66.66 |   83.33
  src/domain             |     100 |    86.2 |     100 |     100
  src/errors             |     100 |       0 |     100 |     100
  src/middleware         |   89.38 |    55.71 |   96.96 |   89.34
  src/models             |   94.44 |      100 |       0 |   94.44
  src/modules/auth       |   90.09 |    75.86 |     100 |   90.09
- src/modules/bookings   |   89.91 |    78.37 |     100 |   90.26
- src/modules/events     |   96.63 |    83.87 |     100 |   97.46
+ src/modules/bookings   |   90.16 |    78.37 |     100 |   90.43
+ src/modules/events     |   96.87 |       80 |     100 |   97.64
  src/routes             |     100 |      100 |     100 |     100
  src/utils              |    64.7 |       50 |   71.42 |    62.5
 ```
 
 | Metric | Covered | Total | Percentage | Threshold |
 | --- | ---: | ---: | ---: | ---: |
-| Statements | 775 | 838 | **92.48%** | 80% |
-| Branches | 200 | 280 | **71.42%** | 70% |
-| Functions | 147 | 154 | **95.45%** | 80% |
-| Lines | 745 | 803 | **92.77%** | 80% |
+| Statements | 794 | 857 | **92.64%** | 80% |
+| Branches | 205 | 288 | **71.18%** | 70% |
+| Functions | 157 | 164 | **95.73%** | 80% |
+| Lines | 762 | 820 | **92.92%** | 80% |
 
 The uncovered lines are mostly defensive branches that are intentionally unreachable in normal
 traffic: environment boot failures, the logger in test mode, unreachable `headersSent` handling, and
@@ -97,6 +98,7 @@ parallel requests at a real replica set and asserts both the response mix and th
 | 20 parallel booking requests for the available seats | Exactly the available number of tickets are sold; no negative inventory; excess requests get `409 INSUFFICIENT_SEATS` |
 | Parallel cancellations of one booking | Seats are restored exactly once; the booking remains a single cancelled record |
 | 10 parallel requests sharing one Idempotency-Key | Exactly one booking document exists; every response references it |
+| Concurrent requests reusing one key for different payloads | One booking commits, the other receives `409 IDEMPOTENCY_CONFLICT`, and inventory remains consistent |
 | Booking races cancellation for the last seat | Count invariants hold: `seatsAvailable + confirmedTickets == capacity` |
 | Add-seats races booking | Arithmetic remains exact; no lost increments |
 | Delete races book | No orphan booking survives; the transaction either commits both or neither |
