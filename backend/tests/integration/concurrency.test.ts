@@ -133,6 +133,29 @@ describe('booking concurrency', () => {
     assertInventoryInvariant(snapshot, 10);
   });
 
+  it('rejects concurrent reuse of an Idempotency-Key with a different payload', async () => {
+    const event = await createEvent(admin.token, { seatsAvailable: 10 });
+    const key = 'parallel-payload-conflict-0001';
+
+    const responses = await Promise.all([
+      bookTickets(user.token, event.id, 2, key),
+      bookTickets(user.token, event.id, 3, key),
+    ]);
+
+    const created = responses.filter((response) => response.status === 201);
+    const conflicts = responses.filter((response) => response.status === 409);
+
+    expect(created).toHaveLength(1);
+    expect(conflicts).toHaveLength(1);
+    expect(conflicts[0]?.body.code).toBe('IDEMPOTENCY_CONFLICT');
+    expect(await BookingModel.countDocuments()).toBe(1);
+
+    const snapshot = await inventory(event.id);
+    expect(snapshot.seatsAvailable).toBe(10 - created[0]?.body.tickets);
+    expect(snapshot.confirmedTickets).toBe(created[0]?.body.tickets);
+    assertInventoryInvariant(snapshot, 10);
+  });
+
   it('keeps the invariant when a booking races a cancellation for the last seat', async () => {
     const event = await createEvent(admin.token, { seatsAvailable: 1 });
     const booking = await bookTickets(user.token, event.id, 1);
