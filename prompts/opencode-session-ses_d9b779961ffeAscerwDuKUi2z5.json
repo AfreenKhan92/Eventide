@@ -1,0 +1,3544 @@
+{
+  "info": {
+    "id": "ses_d9b779961ffeAscerwDuKUi2z5",
+    "parentID": "ses_d9bf9e4e6ffeCbLEzHDApZ0WxD",
+    "projectID": "b2a764c600f41fcd408c9a1d39a855dae88ae972",
+    "agent": "general",
+    "model": {
+      "id": "muse-ember-1.1-free",
+      "providerID": "opencode",
+      "variant": "default"
+    },
+    "cost": 0,
+    "tokens": {
+      "input": 102972,
+      "output": 10244,
+      "reasoning": 6951,
+      "cache": {
+        "read": 1557820,
+        "write": 0
+      }
+    },
+    "outcome": "succeeded",
+    "time": {
+      "created": 1796982990564,
+      "updated": 1796983288666,
+      "busy": 1796982990587,
+      "idle": 1796983288671
+    },
+    "title": "[redacted:session-title:ses_d9b779961ffeAscerwDuKUi2z5]",
+    "permissions": [
+      {
+        "action": "browser",
+        "resource": "*",
+        "effect": "allow"
+      },
+      {
+        "action": "skill",
+        "resource": "browser",
+        "effect": "allow"
+      }
+    ],
+    "location": {
+      "directory": "/[redacted:session-directory:ses_d9b779961ffeAscerwDuKUi2z5]"
+    }
+  },
+  "messages": [
+    {
+      "id": "msg_2648866ed001hQHwqiWSNeCg9Z",
+      "time": {
+        "created": 1796982990598
+      },
+      "text": "[redacted:text:msg_2648866ed001hQHwqiWSNeCg9Z]",
+      "type": "user"
+    },
+    {
+      "id": "msg_26488670f001h0UiJPFcNEX2hH",
+      "time": {
+        "created": 1796982990623,
+        "streamed": 1796982992209,
+        "completed": 1796982992219
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "",
+          "native": {
+            "redacted": "reasoning-native:msg_26488670f001h0UiJPFcNEX2hH"
+          },
+          "time": {
+            "created": 1796982991734,
+            "completed": 1796982991760
+          }
+        },
+        {
+          "type": "text",
+          "text": "[redacted:text:msg_26488670f001h0UiJPFcNEX2hH]",
+          "native": {
+            "redacted": "text-native:msg_26488670f001h0UiJPFcNEX2hH"
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a264886a727681b7647834e0dfb27d",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26488670f001h0UiJPFcNEX2hH"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26488670f001h0UiJPFcNEX2hH"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26488670f001h0UiJPFcNEX2hH]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_26488670f001h0UiJPFcNEX2hH]",
+                "mime": "application/pdf",
+                "name": "[redacted:tool-file-name:msg_26488670f001h0UiJPFcNEX2hH]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26488670f001h0UiJPFcNEX2hH"
+            }
+          },
+          "time": {
+            "created": 1796982991938,
+            "ran": 1796982992151,
+            "completed": 1796982992173
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a264886af673d08500a3cb82fef146",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26488670f001h0UiJPFcNEX2hH"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26488670f001h0UiJPFcNEX2hH"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26488670f001h0UiJPFcNEX2hH]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26488670f001h0UiJPFcNEX2hH"
+            }
+          },
+          "time": {
+            "created": 1796982992035,
+            "ran": 1796982992154,
+            "completed": 1796982992167
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "native": {
+        "responseId": "resp_6b1bc8cfc782a6a1e7be45e3"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 7506,
+        "output": 148,
+        "reasoning": 56,
+        "cache": {
+          "read": 0,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_264886d68001yANtNK1ZSyhA1p",
+      "time": {
+        "created": 1796982992236,
+        "streamed": 1796982995832,
+        "completed": 1796982997138
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "",
+          "native": {
+            "redacted": "reasoning-native:msg_264886d68001yANtNK1ZSyhA1p"
+          },
+          "time": {
+            "created": 1796982995562,
+            "completed": 1796982995564
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648876cd70ed8cf606451ed1c6ad",
+          "name": "shell",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_264886d68001yANtNK1ZSyhA1p"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264886d68001yANtNK1ZSyhA1p"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264886d68001yANtNK1ZSyhA1p]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264886d68001yANtNK1ZSyhA1p"
+            }
+          },
+          "time": {
+            "created": 1796982995624,
+            "ran": 1796982995824,
+            "completed": 1796982997135
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "native": {
+        "responseId": "resp_6b1bc8d21a3a64ae22db478d"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 2265,
+        "output": 185,
+        "reasoning": 3,
+        "cache": {
+          "read": 7412,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2648880a4001d8bGi998JXIVqp",
+      "time": {
+        "created": 1796982997164,
+        "streamed": 1796983012360,
+        "completed": 1796983012958
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "",
+          "native": {
+            "redacted": "reasoning-native:msg_2648880a4001d8bGi998JXIVqp"
+          },
+          "time": {
+            "created": 1796983011802,
+            "completed": 1796983011804
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a26488b81a777eb220f276355439fb",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_2648880a4001d8bGi998JXIVqp"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_2648880a4001d8bGi998JXIVqp"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_2648880a4001d8bGi998JXIVqp]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_2648880a4001d8bGi998JXIVqp"
+            }
+          },
+          "time": {
+            "created": 1796983011807,
+            "ran": 1796983012318,
+            "completed": 1796983012377
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a26488b8aa7429a6c7c97a2e1aa780",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_2648880a4001d8bGi998JXIVqp"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_2648880a4001d8bGi998JXIVqp"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_2648880a4001d8bGi998JXIVqp]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_2648880a4001d8bGi998JXIVqp"
+            }
+          },
+          "time": {
+            "created": 1796983011919,
+            "ran": 1796983012324,
+            "completed": 1796983012384
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a26488b92c7550bc550f962f864ac8",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_2648880a4001d8bGi998JXIVqp"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_2648880a4001d8bGi998JXIVqp"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_2648880a4001d8bGi998JXIVqp]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_2648880a4001d8bGi998JXIVqp"
+            }
+          },
+          "time": {
+            "created": 1796983012069,
+            "ran": 1796983012332,
+            "completed": 1796983012381
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a26488b9b772c5ba8f9ee688251d87",
+          "name": "glob",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_2648880a4001d8bGi998JXIVqp"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_2648880a4001d8bGi998JXIVqp"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_2648880a4001d8bGi998JXIVqp]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_2648880a4001d8bGi998JXIVqp"
+            }
+          },
+          "time": {
+            "created": 1796983012194,
+            "ran": 1796983012339,
+            "completed": 1796983012954
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "native": {
+        "responseId": "resp_6b1bc8e33da2879da91c43c8"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 1410,
+        "output": 228,
+        "reasoning": 24,
+        "cache": {
+          "read": 9588,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_26488be70001bwmZGTOJ6MZMzU",
+      "time": {
+        "created": 1796983012984,
+        "streamed": 1796983016980,
+        "completed": 1796983016983
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "tool",
+          "id": "call_01a26488c9c777dca605a007ebc44755",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26488be70001bwmZGTOJ6MZMzU"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26488be70001bwmZGTOJ6MZMzU"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26488be70001bwmZGTOJ6MZMzU]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26488be70001bwmZGTOJ6MZMzU"
+            }
+          },
+          "time": {
+            "created": 1796983016867,
+            "ran": 1796983016877,
+            "completed": 1796983016904
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a26488ca3c77fd97a387188fac9db3",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26488be70001bwmZGTOJ6MZMzU"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26488be70001bwmZGTOJ6MZMzU"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26488be70001bwmZGTOJ6MZMzU]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26488be70001bwmZGTOJ6MZMzU"
+            }
+          },
+          "time": {
+            "created": 1796983016870,
+            "ran": 1796983016886,
+            "completed": 1796983016911
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a26488cacc731eaeb0f312b4f28ecb",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26488be70001bwmZGTOJ6MZMzU"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26488be70001bwmZGTOJ6MZMzU"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26488be70001bwmZGTOJ6MZMzU]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26488be70001bwmZGTOJ6MZMzU"
+            }
+          },
+          "time": {
+            "created": 1796983016872,
+            "ran": 1796983016891,
+            "completed": 1796983016945
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a26488cb627362b4257ab7da039443",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26488be70001bwmZGTOJ6MZMzU"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26488be70001bwmZGTOJ6MZMzU"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26488be70001bwmZGTOJ6MZMzU]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26488be70001bwmZGTOJ6MZMzU"
+            }
+          },
+          "time": {
+            "created": 1796983016873,
+            "ran": 1796983016898,
+            "completed": 1796983016909
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "native": {
+        "responseId": "resp_6b1bc8e7da0dc41fc23945a5"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 12875,
+        "output": 240,
+        "reasoning": 0,
+        "cache": {
+          "read": 10996,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_26488ce23001OseiYYVeS64RSJ",
+      "time": {
+        "created": 1796983017004,
+        "streamed": 1796983021359,
+        "completed": 1796983027364
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "",
+          "native": {
+            "redacted": "reasoning-native:msg_26488ce23001OseiYYVeS64RSJ"
+          },
+          "time": {
+            "created": 1796983020509,
+            "completed": 1796983020512
+          }
+        },
+        {
+          "type": "text",
+          "text": "[redacted:text:msg_26488ce23001OseiYYVeS64RSJ]",
+          "native": {
+            "redacted": "text-native:msg_26488ce23001OseiYYVeS64RSJ"
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a26488d976706588e05da6a3d62f48",
+          "name": "shell",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26488ce23001OseiYYVeS64RSJ"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26488ce23001OseiYYVeS64RSJ"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26488ce23001OseiYYVeS64RSJ]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26488ce23001OseiYYVeS64RSJ"
+            }
+          },
+          "time": {
+            "created": 1796983020519,
+            "ran": 1796983021148,
+            "completed": 1796983027361
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "native": {
+        "responseId": "resp_6b1bc8eba873e47b371d46d4"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 1926,
+        "output": 284,
+        "reasoning": 7,
+        "cache": {
+          "read": 23796,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_26488f6b0001xNQzqf5ILQB4J8",
+      "time": {
+        "created": 1796983027382,
+        "streamed": 1796983031837,
+        "completed": 1796983031839
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "tool",
+          "id": "call_01a26489023d772298f1e7a8ac026f1f",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26488f6b0001xNQzqf5ILQB4J8"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26488f6b0001xNQzqf5ILQB4J8"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26488f6b0001xNQzqf5ILQB4J8]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26488f6b0001xNQzqf5ILQB4J8"
+            }
+          },
+          "time": {
+            "created": 1796983031625,
+            "ran": 1796983031768,
+            "completed": 1796983031813
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648902bf75348cc6f3df89dde19f",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26488f6b0001xNQzqf5ILQB4J8"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26488f6b0001xNQzqf5ILQB4J8"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26488f6b0001xNQzqf5ILQB4J8]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26488f6b0001xNQzqf5ILQB4J8"
+            }
+          },
+          "time": {
+            "created": 1796983031629,
+            "ran": 1796983031778,
+            "completed": 1796983031818
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a26489034c76c7967820e36b832d51",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26488f6b0001xNQzqf5ILQB4J8"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26488f6b0001xNQzqf5ILQB4J8"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26488f6b0001xNQzqf5ILQB4J8]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26488f6b0001xNQzqf5ILQB4J8"
+            }
+          },
+          "time": {
+            "created": 1796983031633,
+            "ran": 1796983031783,
+            "completed": 1796983031822
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648903e77181ab5bba0c3a77e795",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26488f6b0001xNQzqf5ILQB4J8"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26488f6b0001xNQzqf5ILQB4J8"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26488f6b0001xNQzqf5ILQB4J8]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26488f6b0001xNQzqf5ILQB4J8"
+            }
+          },
+          "time": {
+            "created": 1796983031637,
+            "ran": 1796983031791,
+            "completed": 1796983031825
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a26489047b77eeb3bb12e305c281ea",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26488f6b0001xNQzqf5ILQB4J8"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26488f6b0001xNQzqf5ILQB4J8"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26488f6b0001xNQzqf5ILQB4J8]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26488f6b0001xNQzqf5ILQB4J8"
+            }
+          },
+          "time": {
+            "created": 1796983031640,
+            "ran": 1796983031794,
+            "completed": 1796983031831
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a264890507733d855abe1992c031ac",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26488f6b0001xNQzqf5ILQB4J8"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26488f6b0001xNQzqf5ILQB4J8"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26488f6b0001xNQzqf5ILQB4J8]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26488f6b0001xNQzqf5ILQB4J8"
+            }
+          },
+          "time": {
+            "created": 1796983031644,
+            "ran": 1796983031797,
+            "completed": 1796983031828
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648905a7740eb65c5f9be9654aec",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26488f6b0001xNQzqf5ILQB4J8"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26488f6b0001xNQzqf5ILQB4J8"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26488f6b0001xNQzqf5ILQB4J8]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26488f6b0001xNQzqf5ILQB4J8"
+            }
+          },
+          "time": {
+            "created": 1796983031646,
+            "ran": 1796983031801,
+            "completed": 1796983031833
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "native": {
+        "responseId": "resp_6b1bc8f6617ff688a40f4356"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 1467,
+        "output": 451,
+        "reasoning": 0,
+        "cache": {
+          "read": 25716,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_26489082d0013eHBPqZWKrzOgo",
+      "time": {
+        "created": 1796983031859,
+        "streamed": 1796983036286,
+        "completed": 1796983036298
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "tool",
+          "id": "call_01a2648915ac744fa9b345ceb921141a",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26489082d0013eHBPqZWKrzOgo"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26489082d0013eHBPqZWKrzOgo"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26489082d0013eHBPqZWKrzOgo]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26489082d0013eHBPqZWKrzOgo"
+            }
+          },
+          "time": {
+            "created": 1796983036265,
+            "ran": 1796983036272,
+            "completed": 1796983036292
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a264891639724d8c50e343712ef5a1",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26489082d0013eHBPqZWKrzOgo"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26489082d0013eHBPqZWKrzOgo"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26489082d0013eHBPqZWKrzOgo]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26489082d0013eHBPqZWKrzOgo"
+            }
+          },
+          "time": {
+            "created": 1796983036268,
+            "ran": 1796983036274,
+            "completed": 1796983036295
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648916d877cc84899cfa70e06cd7",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26489082d0013eHBPqZWKrzOgo"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26489082d0013eHBPqZWKrzOgo"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26489082d0013eHBPqZWKrzOgo]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26489082d0013eHBPqZWKrzOgo"
+            }
+          },
+          "time": {
+            "created": 1796983036269,
+            "ran": 1796983036281,
+            "completed": 1796983036297
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "native": {
+        "responseId": "resp_6b1bc8fba1f80b32efd04426"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 4783,
+        "output": 199,
+        "reasoning": 0,
+        "cache": {
+          "read": 27124,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_264891996001cZH4dROUKP4l3W",
+      "time": {
+        "created": 1796983036318,
+        "streamed": 1796983043213,
+        "completed": 1796983043216
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "tool",
+          "id": "call_01a264892b77718783fd2a626debfec2",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_264891996001cZH4dROUKP4l3W"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264891996001cZH4dROUKP4l3W"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264891996001cZH4dROUKP4l3W]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264891996001cZH4dROUKP4l3W"
+            }
+          },
+          "time": {
+            "created": 1796983042646,
+            "ran": 1796983042655,
+            "completed": 1796983042676
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a264892c077004b839f8a0a3f84e86",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_264891996001cZH4dROUKP4l3W"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264891996001cZH4dROUKP4l3W"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264891996001cZH4dROUKP4l3W]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264891996001cZH4dROUKP4l3W"
+            }
+          },
+          "time": {
+            "created": 1796983042649,
+            "ran": 1796983042658,
+            "completed": 1796983042678
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a264892cad7640a746e6ee69853639",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_264891996001cZH4dROUKP4l3W"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264891996001cZH4dROUKP4l3W"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264891996001cZH4dROUKP4l3W]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264891996001cZH4dROUKP4l3W"
+            }
+          },
+          "time": {
+            "created": 1796983042652,
+            "ran": 1796983042666,
+            "completed": 1796983042680
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "native": {
+        "responseId": "resp_6b1bc900137a11283c154b00"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 4085,
+        "output": 200,
+        "reasoning": 0,
+        "cache": {
+          "read": 31860,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_264893499001SYpRP7N8SYOSL4",
+      "time": {
+        "created": 1796983043229,
+        "streamed": 1796983049463,
+        "completed": 1796983049497
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "tool",
+          "id": "call_01a2648943ac77f3b95261581ff8afe1",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_264893499001SYpRP7N8SYOSL4"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264893499001SYpRP7N8SYOSL4"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264893499001SYpRP7N8SYOSL4]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264893499001SYpRP7N8SYOSL4"
+            }
+          },
+          "time": {
+            "created": 1796983049389,
+            "ran": 1796983049409,
+            "completed": 1796983049475
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a264894428744397c5fb152706c7e4",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_264893499001SYpRP7N8SYOSL4"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264893499001SYpRP7N8SYOSL4"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264893499001SYpRP7N8SYOSL4]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264893499001SYpRP7N8SYOSL4"
+            }
+          },
+          "time": {
+            "created": 1796983049397,
+            "ran": 1796983049417,
+            "completed": 1796983049482
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648944b27443b59dc5a63e638447",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_264893499001SYpRP7N8SYOSL4"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264893499001SYpRP7N8SYOSL4"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264893499001SYpRP7N8SYOSL4]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264893499001SYpRP7N8SYOSL4"
+            }
+          },
+          "time": {
+            "created": 1796983049399,
+            "ran": 1796983049429,
+            "completed": 1796983049480
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a26489454e706a8415f118f853a8f1",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_264893499001SYpRP7N8SYOSL4"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264893499001SYpRP7N8SYOSL4"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264893499001SYpRP7N8SYOSL4]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264893499001SYpRP7N8SYOSL4"
+            }
+          },
+          "time": {
+            "created": 1796983049401,
+            "ran": 1796983049434,
+            "completed": 1796983049484
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648945d871089f79a16edcbcb16e",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_264893499001SYpRP7N8SYOSL4"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264893499001SYpRP7N8SYOSL4"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264893499001SYpRP7N8SYOSL4]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264893499001SYpRP7N8SYOSL4"
+            }
+          },
+          "time": {
+            "created": 1796983049403,
+            "ran": 1796983049437,
+            "completed": 1796983049487
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a26489467470cb9077001c6ffdee42",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_264893499001SYpRP7N8SYOSL4"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264893499001SYpRP7N8SYOSL4"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264893499001SYpRP7N8SYOSL4]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264893499001SYpRP7N8SYOSL4"
+            }
+          },
+          "time": {
+            "created": 1796983049404,
+            "ran": 1796983049452,
+            "completed": 1796983049493
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a26489470e722e8737cf3b2fe1e82a",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_264893499001SYpRP7N8SYOSL4"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264893499001SYpRP7N8SYOSL4"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264893499001SYpRP7N8SYOSL4]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264893499001SYpRP7N8SYOSL4"
+            }
+          },
+          "time": {
+            "created": 1796983049405,
+            "ran": 1796983049458,
+            "completed": 1796983049495
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a26489479a72a5bf18d9319c650866",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_264893499001SYpRP7N8SYOSL4"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264893499001SYpRP7N8SYOSL4"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264893499001SYpRP7N8SYOSL4]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264893499001SYpRP7N8SYOSL4"
+            }
+          },
+          "time": {
+            "created": 1796983049406,
+            "ran": 1796983049461,
+            "completed": 1796983049490
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "native": {
+        "responseId": "resp_6b1bc90769394058b68840c2"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 5150,
+        "output": 513,
+        "reasoning": 0,
+        "cache": {
+          "read": 35828,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_264894d25001jjfYSOSu34Wnfs",
+      "time": {
+        "created": 1796983049516,
+        "streamed": 1796983057514,
+        "completed": 1796983057523
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "tool",
+          "id": "call_01a26489677972f1b22bdea4fb392654",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_264894d25001jjfYSOSu34Wnfs"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264894d25001jjfYSOSu34Wnfs"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264894d25001jjfYSOSu34Wnfs]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264894d25001jjfYSOSu34Wnfs"
+            }
+          },
+          "time": {
+            "created": 1796983056779,
+            "ran": 1796983057437,
+            "completed": 1796983057474
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a264896804727ca3f2e5434f23b18a",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_264894d25001jjfYSOSu34Wnfs"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264894d25001jjfYSOSu34Wnfs"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264894d25001jjfYSOSu34Wnfs]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264894d25001jjfYSOSu34Wnfs"
+            }
+          },
+          "time": {
+            "created": 1796983056820,
+            "ran": 1796983057442,
+            "completed": 1796983057471
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648968a27689a4cba5ef85c23904",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_264894d25001jjfYSOSu34Wnfs"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264894d25001jjfYSOSu34Wnfs"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264894d25001jjfYSOSu34Wnfs]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264894d25001jjfYSOSu34Wnfs"
+            }
+          },
+          "time": {
+            "created": 1796983057035,
+            "ran": 1796983057451,
+            "completed": 1796983057468
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648969287048829c1bc3b28bcc2f",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_264894d25001jjfYSOSu34Wnfs"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264894d25001jjfYSOSu34Wnfs"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264894d25001jjfYSOSu34Wnfs]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264894d25001jjfYSOSu34Wnfs"
+            }
+          },
+          "time": {
+            "created": 1796983057110,
+            "ran": 1796983057457,
+            "completed": 1796983057477
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648969cb7227994249dbd8dc456d",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_264894d25001jjfYSOSu34Wnfs"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264894d25001jjfYSOSu34Wnfs"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264894d25001jjfYSOSu34Wnfs]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264894d25001jjfYSOSu34Wnfs"
+            }
+          },
+          "time": {
+            "created": 1796983057271,
+            "ran": 1796983057508,
+            "completed": 1796983057520
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "native": {
+        "responseId": "resp_6b1bc91035e0915aebd64ddd"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 4171,
+        "output": 321,
+        "reasoning": 0,
+        "cache": {
+          "read": 40948,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_264896c81001ZeWiEevsFuWoAA",
+      "time": {
+        "created": 1796983057545,
+        "streamed": 1796983062562,
+        "completed": 1796983062571
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "",
+          "native": {
+            "redacted": "reasoning-native:msg_264896c81001ZeWiEevsFuWoAA"
+          },
+          "time": {
+            "created": 1796983062342,
+            "completed": 1796983062346
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a26489776c700e91b4ea7f6844bd0a",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_264896c81001ZeWiEevsFuWoAA"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264896c81001ZeWiEevsFuWoAA"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264896c81001ZeWiEevsFuWoAA]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264896c81001ZeWiEevsFuWoAA"
+            }
+          },
+          "time": {
+            "created": 1796983062350,
+            "ran": 1796983062376,
+            "completed": 1796983062424
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648977f0750e9029d4fd6513dacf",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_264896c81001ZeWiEevsFuWoAA"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264896c81001ZeWiEevsFuWoAA"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264896c81001ZeWiEevsFuWoAA]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264896c81001ZeWiEevsFuWoAA"
+            }
+          },
+          "time": {
+            "created": 1796983062353,
+            "ran": 1796983062384,
+            "completed": 1796983062446
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a26489788c76fd8e22bcfeccab832b",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_264896c81001ZeWiEevsFuWoAA"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264896c81001ZeWiEevsFuWoAA"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264896c81001ZeWiEevsFuWoAA]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264896c81001ZeWiEevsFuWoAA"
+            }
+          },
+          "time": {
+            "created": 1796983062357,
+            "ran": 1796983062396,
+            "completed": 1796983062442
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648979187601a91da8407a9a568e",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_264896c81001ZeWiEevsFuWoAA"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264896c81001ZeWiEevsFuWoAA"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264896c81001ZeWiEevsFuWoAA]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264896c81001ZeWiEevsFuWoAA"
+            }
+          },
+          "time": {
+            "created": 1796983062361,
+            "ran": 1796983062404,
+            "completed": 1796983062449
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648979a571c79e6e7be209dac36d",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_264896c81001ZeWiEevsFuWoAA"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264896c81001ZeWiEevsFuWoAA"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264896c81001ZeWiEevsFuWoAA]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264896c81001ZeWiEevsFuWoAA"
+            }
+          },
+          "time": {
+            "created": 1796983062364,
+            "ran": 1796983062409,
+            "completed": 1796983062454
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a264897a40779f987a88503628fc48",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_264896c81001ZeWiEevsFuWoAA"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264896c81001ZeWiEevsFuWoAA"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264896c81001ZeWiEevsFuWoAA]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264896c81001ZeWiEevsFuWoAA"
+            }
+          },
+          "time": {
+            "created": 1796983062367,
+            "ran": 1796983062497,
+            "completed": 1796983062507
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "native": {
+        "responseId": "resp_6b1bc9142f128fd54def493a"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 3473,
+        "output": 387,
+        "reasoning": 2,
+        "cache": {
+          "read": 45044,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_264898046001kbLJMT1R5BQFSt",
+      "time": {
+        "created": 1796983062610,
+        "streamed": 1796983071397,
+        "completed": 1796983071436
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "tool",
+          "id": "call_01a264899dca710d9338236ff1abc59b",
+          "name": "grep",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_264898046001kbLJMT1R5BQFSt"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264898046001kbLJMT1R5BQFSt"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264898046001kbLJMT1R5BQFSt]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264898046001kbLJMT1R5BQFSt"
+            }
+          },
+          "time": {
+            "created": 1796983070667,
+            "ran": 1796983071341,
+            "completed": 1796983071427
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a264899ebf7010a4149f3c0d9e2a31",
+          "name": "grep",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_264898046001kbLJMT1R5BQFSt"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264898046001kbLJMT1R5BQFSt"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264898046001kbLJMT1R5BQFSt]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264898046001kbLJMT1R5BQFSt"
+            }
+          },
+          "time": {
+            "created": 1796983070825,
+            "ran": 1796983071346,
+            "completed": 1796983071434
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a264899fa874c3b3373ad8dcf34831",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_264898046001kbLJMT1R5BQFSt"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264898046001kbLJMT1R5BQFSt"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264898046001kbLJMT1R5BQFSt]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264898046001kbLJMT1R5BQFSt"
+            }
+          },
+          "time": {
+            "created": 1796983071079,
+            "ran": 1796983071354,
+            "completed": 1796983071392
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a26489a02f70ac8d7880cae89aecea",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_264898046001kbLJMT1R5BQFSt"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264898046001kbLJMT1R5BQFSt"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264898046001kbLJMT1R5BQFSt]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264898046001kbLJMT1R5BQFSt"
+            }
+          },
+          "time": {
+            "created": 1796983071194,
+            "ran": 1796983071383,
+            "completed": 1796983071403
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "native": {
+        "responseId": "resp_6b1bc91e3d85fc85efb14d4e"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 6034,
+        "output": 310,
+        "reasoning": 0,
+        "cache": {
+          "read": 48500,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_26489a2da001PKB8lkWuEoplmg",
+      "time": {
+        "created": 1796983071457,
+        "streamed": 1796983076583,
+        "completed": 1796983076623
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "",
+          "native": {
+            "redacted": "reasoning-native:msg_26489a2da001PKB8lkWuEoplmg"
+          },
+          "time": {
+            "created": 1796983076165,
+            "completed": 1796983076167
+          }
+        },
+        {
+          "type": "text",
+          "text": "[redacted:text:msg_26489a2da001PKB8lkWuEoplmg]",
+          "native": {
+            "redacted": "text-native:msg_26489a2da001PKB8lkWuEoplmg"
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a26489b2737243871b27c6e021dfaf",
+          "name": "grep",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26489a2da001PKB8lkWuEoplmg"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26489a2da001PKB8lkWuEoplmg"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26489a2da001PKB8lkWuEoplmg]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26489a2da001PKB8lkWuEoplmg"
+            }
+          },
+          "time": {
+            "created": 1796983076173,
+            "ran": 1796983076540,
+            "completed": 1796983076607
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a26489b37a72e88dcc812e9ab0bb26",
+          "name": "grep",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26489a2da001PKB8lkWuEoplmg"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26489a2da001PKB8lkWuEoplmg"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26489a2da001PKB8lkWuEoplmg]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26489a2da001PKB8lkWuEoplmg"
+            }
+          },
+          "time": {
+            "created": 1796983076176,
+            "ran": 1796983076544,
+            "completed": 1796983076620
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a26489b46c7007840adfd836818021",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26489a2da001PKB8lkWuEoplmg"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26489a2da001PKB8lkWuEoplmg"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26489a2da001PKB8lkWuEoplmg]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26489a2da001PKB8lkWuEoplmg"
+            }
+          },
+          "time": {
+            "created": 1796983076533,
+            "ran": 1796983076553,
+            "completed": 1796983076586
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "native": {
+        "responseId": "resp_6b1bc9234154cb9f33164785"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 4907,
+        "output": 278,
+        "reasoning": 19,
+        "cache": {
+          "read": 54516,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_26489b71a001hUKfhygrm5Eik4",
+      "time": {
+        "created": 1796983076641,
+        "streamed": 1796983082006,
+        "completed": 1796983082082
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "tool",
+          "id": "call_01a26489c4e777e5b762bc5f5a56d35d",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26489b71a001hUKfhygrm5Eik4"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26489b71a001hUKfhygrm5Eik4"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26489b71a001hUKfhygrm5Eik4]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26489b71a001hUKfhygrm5Eik4"
+            }
+          },
+          "time": {
+            "created": 1796983081771,
+            "ran": 1796983081780,
+            "completed": 1796983081813
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a26489c5647551958a7cba25d4a173",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26489b71a001hUKfhygrm5Eik4"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26489b71a001hUKfhygrm5Eik4"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26489b71a001hUKfhygrm5Eik4]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26489b71a001hUKfhygrm5Eik4"
+            }
+          },
+          "time": {
+            "created": 1796983081773,
+            "ran": 1796983081783,
+            "completed": 1796983081822
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a26489c5f270d2b2ac5778edbc24a8",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26489b71a001hUKfhygrm5Eik4"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26489b71a001hUKfhygrm5Eik4"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26489b71a001hUKfhygrm5Eik4]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26489b71a001hUKfhygrm5Eik4"
+            }
+          },
+          "time": {
+            "created": 1796983081775,
+            "ran": 1796983081994,
+            "completed": 1796983082021
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a26489c66c71e7b23b77905d7b378f",
+          "name": "grep",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26489b71a001hUKfhygrm5Eik4"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26489b71a001hUKfhygrm5Eik4"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26489b71a001hUKfhygrm5Eik4]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26489b71a001hUKfhygrm5Eik4"
+            }
+          },
+          "time": {
+            "created": 1796983081776,
+            "ran": 1796983081999,
+            "completed": 1796983082079
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "native": {
+        "responseId": "resp_6b1bc9289dc96453b6ff443d"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 2303,
+        "output": 276,
+        "reasoning": 0,
+        "cache": {
+          "read": 59380,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_26489cc70001hRtXzDc1mDuKbn",
+      "time": {
+        "created": 1796983082103,
+        "streamed": 1796983087563,
+        "completed": 1796983087566
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "",
+          "native": {
+            "redacted": "reasoning-native:msg_26489cc70001hRtXzDc1mDuKbn"
+          },
+          "time": {
+            "created": 1796983086865,
+            "completed": 1796983086867
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a26489da27703db7da860addce6c4e",
+          "name": "shell",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26489cc70001hRtXzDc1mDuKbn"
+          },
+          "state": {
+            "status": "error",
+            "input": {
+              "redacted": "tool-input:msg_26489cc70001hRtXzDc1mDuKbn"
+            },
+            "error": {
+              "type": "unknown",
+              "message": "Portable shell scanner cannot analyze command: invalid-structure"
+            }
+          },
+          "time": {
+            "created": 1796983086869,
+            "ran": 1796983086874,
+            "completed": 1796983086916
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "native": {
+        "responseId": "resp_6b1bc92d5bb915bc48e54113"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 4144,
+        "output": 164,
+        "reasoning": 9,
+        "cache": {
+          "read": 61556,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_26489e1dd001xvdF4sS6Xt1Rsa",
+      "time": {
+        "created": 1796983087585,
+        "streamed": 1796983094052,
+        "completed": 1796983094054
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "",
+          "native": {
+            "redacted": "reasoning-native:msg_26489e1dd001xvdF4sS6Xt1Rsa"
+          },
+          "time": {
+            "created": 1796983093903,
+            "completed": 1796983093904
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a26489f61874d6b777cdad6af8a5da",
+          "name": "grep",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26489e1dd001xvdF4sS6Xt1Rsa"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26489e1dd001xvdF4sS6Xt1Rsa"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26489e1dd001xvdF4sS6Xt1Rsa]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26489e1dd001xvdF4sS6Xt1Rsa"
+            }
+          },
+          "time": {
+            "created": 1796983093905,
+            "ran": 1796983093908,
+            "completed": 1796983093990
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "native": {
+        "responseId": "resp_6b1bc934d89727c1b0244747"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 263,
+        "output": 83,
+        "reasoning": 15,
+        "cache": {
+          "read": 65652,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_26489fb34001k0MV5ptenXFtQO",
+      "time": {
+        "created": 1796983094074,
+        "streamed": 1796983101891,
+        "completed": 1796983101895
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "",
+          "native": {
+            "redacted": "reasoning-native:msg_26489fb34001k0MV5ptenXFtQO"
+          },
+          "time": {
+            "created": 1796983101569,
+            "completed": 1796983101571
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648a141b723badec6c7eac0f1c6c",
+          "name": "grep",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26489fb34001k0MV5ptenXFtQO"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26489fb34001k0MV5ptenXFtQO"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26489fb34001k0MV5ptenXFtQO]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26489fb34001k0MV5ptenXFtQO"
+            }
+          },
+          "time": {
+            "created": 1796983101573,
+            "ran": 1796983101579,
+            "completed": 1796983101637
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648a14c17625ada3cf5ff7acb76c",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_26489fb34001k0MV5ptenXFtQO"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26489fb34001k0MV5ptenXFtQO"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26489fb34001k0MV5ptenXFtQO]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26489fb34001k0MV5ptenXFtQO"
+            }
+          },
+          "time": {
+            "created": 1796983101575,
+            "ran": 1796983101581,
+            "completed": 1796983101606
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "native": {
+        "responseId": "resp_6b1bc93c426b9b5236204d32"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 2331,
+        "output": 150,
+        "reasoning": 45,
+        "cache": {
+          "read": 65908,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2648a19d6001CmyF4wJaijn2BK",
+      "time": {
+        "created": 1796983101916,
+        "streamed": 1796983107123,
+        "completed": 1796983107132
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "",
+          "native": {
+            "redacted": "reasoning-native:msg_2648a19d6001CmyF4wJaijn2BK"
+          },
+          "time": {
+            "created": 1796983107103,
+            "completed": 1796983107111
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648a29b077a089471a8328422102",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_2648a19d6001CmyF4wJaijn2BK"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_2648a19d6001CmyF4wJaijn2BK"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_2648a19d6001CmyF4wJaijn2BK]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_2648a19d6001CmyF4wJaijn2BK"
+            }
+          },
+          "time": {
+            "created": 1796983107115,
+            "ran": 1796983107121,
+            "completed": 1796983107130
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "native": {
+        "responseId": "resp_6b1bc94110c407b0bd7c43df"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 1292,
+        "output": 70,
+        "reasoning": 13,
+        "cache": {
+          "read": 68212,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2648a2e4b001am1HJYmpPNZRyO",
+      "time": {
+        "created": 1796983107153,
+        "streamed": 1796983113881,
+        "completed": 1796983113883
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "",
+          "native": {
+            "redacted": "reasoning-native:msg_2648a2e4b001am1HJYmpPNZRyO"
+          },
+          "time": {
+            "created": 1796983113629,
+            "completed": 1796983113632
+          }
+        },
+        {
+          "type": "text",
+          "text": "[redacted:text:msg_2648a2e4b001am1HJYmpPNZRyO]",
+          "native": {
+            "redacted": "text-native:msg_2648a2e4b001am1HJYmpPNZRyO"
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648a43f376e6bfe4d6af1a979404",
+          "name": "grep",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_2648a2e4b001am1HJYmpPNZRyO"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_2648a2e4b001am1HJYmpPNZRyO"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_2648a2e4b001am1HJYmpPNZRyO]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_2648a2e4b001am1HJYmpPNZRyO"
+            }
+          },
+          "time": {
+            "created": 1796983113637,
+            "ran": 1796983113741,
+            "completed": 1796983113783
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648a44db75bc8d4a2e5bedce010a",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_2648a2e4b001am1HJYmpPNZRyO"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_2648a2e4b001am1HJYmpPNZRyO"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_2648a2e4b001am1HJYmpPNZRyO]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_2648a2e4b001am1HJYmpPNZRyO"
+            }
+          },
+          "time": {
+            "created": 1796983113639,
+            "ran": 1796983113814,
+            "completed": 1796983113868
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648a4578742ba9929993834b2849",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_2648a2e4b001am1HJYmpPNZRyO"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_2648a2e4b001am1HJYmpPNZRyO"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_2648a2e4b001am1HJYmpPNZRyO]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_2648a2e4b001am1HJYmpPNZRyO"
+            }
+          },
+          "time": {
+            "created": 1796983113641,
+            "ran": 1796983113820,
+            "completed": 1796983113872
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "native": {
+        "responseId": "resp_6b1bc9485b0e685d79b94505"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 3507,
+        "output": 258,
+        "reasoning": 54,
+        "cache": {
+          "read": 69492,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2648a48aa001OWLxA1gk5pSF02",
+      "time": {
+        "created": 1796983113905,
+        "streamed": 1796983124194,
+        "completed": 1796983124196
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "",
+          "native": {
+            "redacted": "reasoning-native:msg_2648a48aa001OWLxA1gk5pSF02"
+          },
+          "time": {
+            "created": 1796983119249,
+            "completed": 1796983123213
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648a6b4b74c9be52821e86ace307",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_2648a48aa001OWLxA1gk5pSF02"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_2648a48aa001OWLxA1gk5pSF02"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_2648a48aa001OWLxA1gk5pSF02]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_2648a48aa001OWLxA1gk5pSF02"
+            }
+          },
+          "time": {
+            "created": 1796983123218,
+            "ran": 1796983124102,
+            "completed": 1796983124148
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648a6be775e0bfc9912c63fb2db5",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_2648a48aa001OWLxA1gk5pSF02"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_2648a48aa001OWLxA1gk5pSF02"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_2648a48aa001OWLxA1gk5pSF02]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_2648a48aa001OWLxA1gk5pSF02"
+            }
+          },
+          "time": {
+            "created": 1796983123524,
+            "ran": 1796983124108,
+            "completed": 1796983124145
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648a6c79747d8a05ff0242360ce6",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_2648a48aa001OWLxA1gk5pSF02"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_2648a48aa001OWLxA1gk5pSF02"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_2648a48aa001OWLxA1gk5pSF02]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_2648a48aa001OWLxA1gk5pSF02"
+            }
+          },
+          "time": {
+            "created": 1796983123526,
+            "ran": 1796983124119,
+            "completed": 1796983124152
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648a6d327583a7c563fdb77ea661",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_2648a48aa001OWLxA1gk5pSF02"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_2648a48aa001OWLxA1gk5pSF02"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_2648a48aa001OWLxA1gk5pSF02]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_2648a48aa001OWLxA1gk5pSF02"
+            }
+          },
+          "time": {
+            "created": 1796983123800,
+            "ran": 1796983124123,
+            "completed": 1796983124156
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648a6dc570418631ac81103ebd47",
+          "name": "grep",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_2648a48aa001OWLxA1gk5pSF02"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_2648a48aa001OWLxA1gk5pSF02"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_2648a48aa001OWLxA1gk5pSF02]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_2648a48aa001OWLxA1gk5pSF02"
+            }
+          },
+          "time": {
+            "created": 1796983123827,
+            "ran": 1796983124126,
+            "completed": 1796983124178
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "native": {
+        "responseId": "resp_6b1bc94d406949c5ef824d1b"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 10365,
+        "output": 359,
+        "reasoning": 928,
+        "cache": {
+          "read": 72948,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2648a70f1001tNlOIM7W1D51mF",
+      "time": {
+        "created": 1796983124215,
+        "streamed": 1796983135045,
+        "completed": 1796983135048
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "",
+          "native": {
+            "redacted": "reasoning-native:msg_2648a70f1001tNlOIM7W1D51mF"
+          },
+          "time": {
+            "created": 1796983130353,
+            "completed": 1796983134606
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648a96f7750d8f38546b1cb9158a",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_2648a70f1001tNlOIM7W1D51mF"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_2648a70f1001tNlOIM7W1D51mF"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_2648a70f1001tNlOIM7W1D51mF]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_2648a70f1001tNlOIM7W1D51mF"
+            }
+          },
+          "time": {
+            "created": 1796983134609,
+            "ran": 1796983134920,
+            "completed": 1796983134939
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648a97a0705abaaa90da5fd48d9e",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_2648a70f1001tNlOIM7W1D51mF"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_2648a70f1001tNlOIM7W1D51mF"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_2648a70f1001tNlOIM7W1D51mF]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_2648a70f1001tNlOIM7W1D51mF"
+            }
+          },
+          "time": {
+            "created": 1796983134612,
+            "ran": 1796983134923,
+            "completed": 1796983134942
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648a983374dda05a4162f0595e71",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_2648a70f1001tNlOIM7W1D51mF"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_2648a70f1001tNlOIM7W1D51mF"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_2648a70f1001tNlOIM7W1D51mF]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_2648a70f1001tNlOIM7W1D51mF"
+            }
+          },
+          "time": {
+            "created": 1796983134772,
+            "ran": 1796983134930,
+            "completed": 1796983134943
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "native": {
+        "responseId": "resp_6b1bc958dc16f4db25a442ef"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 3079,
+        "output": 197,
+        "reasoning": 936,
+        "cache": {
+          "read": 83188,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2648a9b56001nh9nbz3Ont8vUn",
+      "time": {
+        "created": 1796983135070,
+        "streamed": 1796983140224,
+        "completed": 1796983180305
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "",
+          "native": {
+            "redacted": "reasoning-native:msg_2648a9b56001nh9nbz3Ont8vUn"
+          },
+          "time": {
+            "created": 1796983139892,
+            "completed": 1796983139894
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648aa9bc776ab73e7d9cd2e4454e",
+          "name": "shell",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_2648a9b56001nh9nbz3Ont8vUn"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_2648a9b56001nh9nbz3Ont8vUn"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_2648a9b56001nh9nbz3Ont8vUn]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_2648a9b56001nh9nbz3Ont8vUn"
+            }
+          },
+          "time": {
+            "created": 1796983139895,
+            "ran": 1796983139898,
+            "completed": 1796983180303
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "native": {
+        "responseId": "resp_6b1bc962505ab90001c84c1e"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 4562,
+        "output": 77,
+        "reasoning": 35,
+        "cache": {
+          "read": 86260,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2648b4c20001qr93dn7DwQb217",
+      "time": {
+        "created": 1796983180331,
+        "streamed": 1796983184788,
+        "completed": 1796983195104
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "",
+          "native": {
+            "redacted": "reasoning-native:msg_2648b4c20001qr93dn7DwQb217"
+          },
+          "time": {
+            "created": 1796983184435,
+            "completed": 1796983184445
+          }
+        },
+        {
+          "type": "text",
+          "text": "[redacted:text:msg_2648b4c20001qr93dn7DwQb217]",
+          "native": {
+            "redacted": "text-native:msg_2648b4c20001qr93dn7DwQb217"
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648b590a7469915f9d325d36e648",
+          "name": "shell",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_2648b4c20001qr93dn7DwQb217"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_2648b4c20001qr93dn7DwQb217"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_2648b4c20001qr93dn7DwQb217]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_2648b4c20001qr93dn7DwQb217"
+            }
+          },
+          "time": {
+            "created": 1796983184454,
+            "ran": 1796983184457,
+            "completed": 1796983195102
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "native": {
+        "responseId": "resp_6b1bc98f432a888f25a3423c"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 436,
+        "output": 127,
+        "reasoning": 23,
+        "cache": {
+          "read": 90740,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2648b85f5001akvIjDQXHDtl6w",
+      "time": {
+        "created": 1796983195135,
+        "streamed": 1796983202849,
+        "completed": 1796983202852
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "",
+          "native": {
+            "redacted": "reasoning-native:msg_2648b85f5001akvIjDQXHDtl6w"
+          },
+          "time": {
+            "created": 1796983201746,
+            "completed": 1796983202289
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648b9fec7486b4ab1e22fcfa005d",
+          "name": "grep",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_2648b85f5001akvIjDQXHDtl6w"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_2648b85f5001akvIjDQXHDtl6w"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_2648b85f5001akvIjDQXHDtl6w]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_2648b85f5001akvIjDQXHDtl6w"
+            }
+          },
+          "time": {
+            "created": 1796983202293,
+            "ran": 1796983202751,
+            "completed": 1796983202814
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648ba0e970fb9829851c77335bd2",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_2648b85f5001akvIjDQXHDtl6w"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_2648b85f5001akvIjDQXHDtl6w"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_2648b85f5001akvIjDQXHDtl6w]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_2648b85f5001akvIjDQXHDtl6w"
+            }
+          },
+          "time": {
+            "created": 1796983202453,
+            "ran": 1796983202757,
+            "completed": 1796983202779
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648ba175710d96a4d47e15329754",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_2648b85f5001akvIjDQXHDtl6w"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_2648b85f5001akvIjDQXHDtl6w"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_2648b85f5001akvIjDQXHDtl6w]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_2648b85f5001akvIjDQXHDtl6w"
+            }
+          },
+          "time": {
+            "created": 1796983202614,
+            "ran": 1796983202763,
+            "completed": 1796983202782
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "native": {
+        "responseId": "resp_6b1bc9a1a6530fe83b5b4694"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 552,
+        "output": 221,
+        "reasoning": 100,
+        "cache": {
+          "read": 91124,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2648ba433001vOw2sgLlCWfyNY",
+      "time": {
+        "created": 1796983202873,
+        "streamed": 1796983225990,
+        "completed": 1796983225992
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "",
+          "native": {
+            "redacted": "reasoning-native:msg_2648ba433001vOw2sgLlCWfyNY"
+          },
+          "time": {
+            "created": 1796983216172,
+            "completed": 1796983225632
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648bfa8a7283ba469c3abf1d3a72",
+          "name": "grep",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_2648ba433001vOw2sgLlCWfyNY"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_2648ba433001vOw2sgLlCWfyNY"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_2648ba433001vOw2sgLlCWfyNY]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_2648ba433001vOw2sgLlCWfyNY"
+            }
+          },
+          "time": {
+            "created": 1796983225635,
+            "ran": 1796983225894,
+            "completed": 1796983225943
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648bfb7d73f6a9828ed125725710",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_2648ba433001vOw2sgLlCWfyNY"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_2648ba433001vOw2sgLlCWfyNY"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_2648ba433001vOw2sgLlCWfyNY]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_2648ba433001vOw2sgLlCWfyNY"
+            }
+          },
+          "time": {
+            "created": 1796983225655,
+            "ran": 1796983225898,
+            "completed": 1796983225919
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "native": {
+        "responseId": "resp_6b1bc9af920b05b3ec934364"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 2041,
+        "output": 187,
+        "reasoning": 1628,
+        "cache": {
+          "read": 91636,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2648bfe96001j73TDiddBG2IiC",
+      "time": {
+        "created": 1796983226012,
+        "streamed": 1796983235356,
+        "completed": 1796983235362
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "",
+          "native": {
+            "redacted": "reasoning-native:msg_2648bfe96001j73TDiddBG2IiC"
+          },
+          "time": {
+            "created": 1796983234414,
+            "completed": 1796983234876
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648c1fb37514b61c0ed72d2d8e6c",
+          "name": "read",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_2648bfe96001j73TDiddBG2IiC"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_2648bfe96001j73TDiddBG2IiC"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_2648bfe96001j73TDiddBG2IiC]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_2648bfe96001j73TDiddBG2IiC"
+            }
+          },
+          "time": {
+            "created": 1796983234940,
+            "ran": 1796983235140,
+            "completed": 1796983235155
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "native": {
+        "responseId": "resp_6b1bc9c180b0777f300741f5"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 4321,
+        "output": 97,
+        "reasoning": 95,
+        "cache": {
+          "read": 93556,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2648c2332001XUGj80mZO4Rqlj",
+      "time": {
+        "created": 1796983235383,
+        "streamed": 1796983245805,
+        "completed": 1796983252695
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "",
+          "native": {
+            "redacted": "reasoning-native:msg_2648c2332001XUGj80mZO4Rqlj"
+          },
+          "time": {
+            "created": 1796983241366,
+            "completed": 1796983245099
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648c471173e8b5b53a4f40cdc656",
+          "name": "grep",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_2648c2332001XUGj80mZO4Rqlj"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_2648c2332001XUGj80mZO4Rqlj"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_2648c2332001XUGj80mZO4Rqlj]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_2648c2332001XUGj80mZO4Rqlj"
+            }
+          },
+          "time": {
+            "created": 1796983245101,
+            "ran": 1796983245739,
+            "completed": 1796983245820
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01a2648c481c73ed96d8cace8ecf6aa1",
+          "name": "grep",
+          "executed": false,
+          "native": {
+            "redacted": "tool-native:msg_2648c2332001XUGj80mZO4Rqlj"
+          },
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_2648c2332001XUGj80mZO4Rqlj"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_2648c2332001XUGj80mZO4Rqlj]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_2648c2332001XUGj80mZO4Rqlj"
+            }
+          },
+          "time": {
+            "created": 1796983245735,
+            "ran": 1796983245743,
+            "completed": 1796983252692
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "native": {
+        "responseId": "resp_6b1bc9c8a1ba52d8028e4652"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 1291,
+        "output": 173,
+        "reasoning": 779,
+        "cache": {
+          "read": 97780,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2648c66ea001Al8wZzhpIicVcG",
+      "time": {
+        "created": 1796983252724,
+        "streamed": 1796983288663,
+        "completed": 1796983288666
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "muse-ember-1.1-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "",
+          "native": {
+            "redacted": "reasoning-native:msg_2648c66ea001Al8wZzhpIicVcG"
+          },
+          "time": {
+            "created": 1796983262099,
+            "completed": 1796983273047
+          }
+        },
+        {
+          "type": "text",
+          "text": "[redacted:text:msg_2648c66ea001Al8wZzhpIicVcG]",
+          "native": {
+            "redacted": "text-native:msg_2648c66ea001Al8wZzhpIicVcG"
+          }
+        }
+      ],
+      "finish": "stop",
+      "native": {
+        "responseId": "resp_6b1bc9dd04418e6c4b6e4be8"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 2433,
+        "output": 4061,
+        "reasoning": 2180,
+        "cache": {
+          "read": 99060,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_2648cf35f001sOd8ztdvS5v8KX",
+      "time": {
+        "created": 1796983288671
+      },
+      "type": "idle",
+      "outcome": "succeeded"
+    }
+  ]
+}

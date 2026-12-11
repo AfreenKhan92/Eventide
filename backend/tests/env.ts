@@ -1,0 +1,9 @@
+process.env.NODE_ENV = 'test';
+process.env.TZ = 'UTC';
+process.env.JWT_SECRET = 'test-only-secret-that-is-definitely-long-enough-1234567890';
+process.env.JWT_EXPIRES_IN = '1h';
+process.env.BCRYPT_ROUNDS = '4';
+process.env.AUTH_RATE_LIMIT_MAX = '100000';
+process.env.AUTH_RATE_LIMIT_WINDOW_MS = '60000';
+process.env.MONGODB_URI = 'mongodb://127.0.0.1:27017/eventide-test-placeholder';
+process.env.CORS_ORIGIN = 'http://localhost:5173';

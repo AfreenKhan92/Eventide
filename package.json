@@ -1,0 +1,22 @@
+{
+  "name": "eventide-ticket-booking",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Eventide — a production-minded Event Ticket Booking System (Express + TypeScript + MongoDB + React).",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev:backend": "npm run dev --workspace backend",
+    "dev:frontend": "npm run dev --workspace frontend",
+    "test": "npm test --workspace backend",
+    "test:coverage": "npm run test:coverage --workspace backend",
+    "build": "npm run build --workspace backend && npm run build --workspace frontend",
+    "seed:demo": "npm run seed:demo --workspace backend",
+    "demo:mongo": "npm run demo:mongo --workspace backend"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

@@ -1,0 +1,441 @@
+{
+  "info": {
+    "id": "ses_d9b8d6397ffeyArVgcjyXWBOIz",
+    "parentID": "ses_d9bf9e4e6ffeCbLEzHDApZ0WxD",
+    "projectID": "b2a764c600f41fcd408c9a1d39a855dae88ae972",
+    "agent": "general",
+    "model": {
+      "id": "deepseek-v4.1-flash-free",
+      "providerID": "opencode",
+      "variant": "default"
+    },
+    "cost": 0,
+    "tokens": {
+      "input": 9808,
+      "output": 9576,
+      "reasoning": 5455,
+      "cache": {
+        "read": 39936,
+        "write": 0
+      }
+    },
+    "outcome": "succeeded",
+    "time": {
+      "created": 1796981562482,
+      "updated": 1796981760768,
+      "busy": 1796981562491,
+      "idle": 1796981760777
+    },
+    "title": "[redacted:session-title:ses_d9b8d6397ffeyArVgcjyXWBOIz]",
+    "permissions": [
+      {
+        "action": "browser",
+        "resource": "*",
+        "effect": "allow"
+      },
+      {
+        "action": "skill",
+        "resource": "browser",
+        "effect": "allow"
+      }
+    ],
+    "location": {
+      "directory": "/[redacted:session-directory:ses_d9b8d6397ffeyArVgcjyXWBOIz]"
+    }
+  },
+  "messages": [
+    {
+      "id": "msg_264729c760019n2yVa4m0hMul3",
+      "time": {
+        "created": 1796981562503
+      },
+      "text": "[redacted:text:msg_264729c760019n2yVa4m0hMul3]",
+      "type": "user"
+    },
+    {
+      "id": "msg_264729c90001aexoWFyGO7ZAW3",
+      "time": {
+        "created": 1796981562520,
+        "streamed": 1796981565262,
+        "completed": 1796981565304
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "deepseek-v4.1-flash-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "[redacted:text:msg_264729c90001aexoWFyGO7ZAW3]"
+        },
+        {
+          "type": "tool",
+          "id": "call_18e7ee8b80e34863b197ef3f",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_264729c90001aexoWFyGO7ZAW3"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_264729c90001aexoWFyGO7ZAW3]"
+              },
+              {
+                "type": "file",
+                "uri": "[redacted:tool-file-uri:msg_264729c90001aexoWFyGO7ZAW3]",
+                "mime": "application/pdf",
+                "name": "[redacted:tool-file-name:msg_264729c90001aexoWFyGO7ZAW3]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_264729c90001aexoWFyGO7ZAW3"
+            }
+          },
+          "time": {
+            "created": 1796981564916,
+            "ran": 1796981565218,
+            "completed": 1796981565296
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 3594,
+        "output": 61,
+        "reasoning": 0,
+        "cache": {
+          "read": 2560,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_26472a78b0014ylVEQRu7T7zLy",
+      "time": {
+        "created": 1796981565331,
+        "streamed": 1796981569349,
+        "completed": 1796981573291
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "deepseek-v4.1-flash-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_26472a78b0014ylVEQRu7T7zLy]",
+          "native": {
+            "redacted": "reasoning-native:msg_26472a78b0014ylVEQRu7T7zLy"
+          },
+          "time": {
+            "created": 1796981567810,
+            "completed": 1796981569335
+          }
+        },
+        {
+          "type": "text",
+          "text": "[redacted:text:msg_26472a78b0014ylVEQRu7T7zLy]"
+        },
+        {
+          "type": "tool",
+          "id": "call_3c67d57c14af4503bcb87354",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26472a78b0014ylVEQRu7T7zLy"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26472a78b0014ylVEQRu7T7zLy]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26472a78b0014ylVEQRu7T7zLy"
+            }
+          },
+          "time": {
+            "created": 1796981568559,
+            "ran": 1796981569342,
+            "completed": 1796981573287
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 121,
+        "output": 137,
+        "reasoning": 41,
+        "cache": {
+          "read": 6144,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_26472c6c200190XscYJ5AMj9fJ",
+      "time": {
+        "created": 1796981573324,
+        "streamed": 1796981575916,
+        "completed": 1796981576805
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "deepseek-v4.1-flash-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_26472c6c200190XscYJ5AMj9fJ]",
+          "native": {
+            "redacted": "reasoning-native:msg_26472c6c200190XscYJ5AMj9fJ"
+          },
+          "time": {
+            "created": 1796981574925,
+            "completed": 1796981575911
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_80b9f9423bd24515afe00597",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26472c6c200190XscYJ5AMj9fJ"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26472c6c200190XscYJ5AMj9fJ]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26472c6c200190XscYJ5AMj9fJ"
+            }
+          },
+          "time": {
+            "created": 1796981575211,
+            "ran": 1796981575914,
+            "completed": 1796981576802
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 334,
+        "output": 112,
+        "reasoning": 12,
+        "cache": {
+          "read": 6144,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_26472d473001quLU2Nij2u03m3",
+      "time": {
+        "created": 1796981576828,
+        "streamed": 1796981581572,
+        "completed": 1796981582354
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "deepseek-v4.1-flash-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_26472d473001quLU2Nij2u03m3]",
+          "native": {
+            "redacted": "reasoning-native:msg_26472d473001quLU2Nij2u03m3"
+          },
+          "time": {
+            "created": 1796981579065,
+            "completed": 1796981581559
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_2f2c7d316ada4ece978016b3",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26472d473001quLU2Nij2u03m3"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26472d473001quLU2Nij2u03m3]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26472d473001quLU2Nij2u03m3"
+            }
+          },
+          "time": {
+            "created": 1796981580213,
+            "ran": 1796981581568,
+            "completed": 1796981582352
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 2550,
+        "output": 154,
+        "reasoning": 103,
+        "cache": {
+          "read": 6400,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_26472ea1f001GpmgrclksRSzIE",
+      "time": {
+        "created": 1796981582378,
+        "streamed": 1796981586691,
+        "completed": 1796981587423
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "deepseek-v4.1-flash-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_26472ea1f001GpmgrclksRSzIE]",
+          "native": {
+            "redacted": "reasoning-native:msg_26472ea1f001GpmgrclksRSzIE"
+          },
+          "time": {
+            "created": 1796981584421,
+            "completed": 1796981586680
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_afafbe9c58014a4a94744497",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_26472ea1f001GpmgrclksRSzIE"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_26472ea1f001GpmgrclksRSzIE]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_26472ea1f001GpmgrclksRSzIE"
+            }
+          },
+          "time": {
+            "created": 1796981585809,
+            "ran": 1796981586688,
+            "completed": 1796981587420
+          }
+        }
+      ],
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 1075,
+        "output": 134,
+        "reasoning": 106,
+        "cache": {
+          "read": 8832,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_26472fded001P6jcQicAZjSoxD",
+      "time": {
+        "created": 1796981587443,
+        "streamed": 1796981760765,
+        "completed": 1796981760768
+      },
+      "type": "assistant",
+      "agent": "general",
+      "model": {
+        "id": "deepseek-v4.1-flash-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "[redacted:reasoning:msg_26472fded001P6jcQicAZjSoxD]",
+          "native": {
+            "redacted": "reasoning-native:msg_26472fded001P6jcQicAZjSoxD"
+          },
+          "time": {
+            "created": 1796981590750,
+            "completed": 1796981760751
+          }
+        },
+        {
+          "type": "text",
+          "text": "[redacted:text:msg_26472fded001P6jcQicAZjSoxD]"
+        }
+      ],
+      "finish": "stop",
+      "rawFinish": "stop",
+      "cost": 0,
+      "tokens": {
+        "input": 2134,
+        "output": 8978,
+        "reasoning": 5193,
+        "cache": {
+          "read": 9856,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_26475a309001t1ZStMtyMP09QR",
+      "time": {
+        "created": 1796981760777
+      },
+      "type": "idle",
+      "outcome": "succeeded"
+    }
+  ]
+}
