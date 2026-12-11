@@ -650,10 +650,4 @@ able to discuss them is exactly where the human part of this kata sits.
 ---
 
 Built for the Incubyte TDD assessment. The project is version-controlled with Git (see `git log`
-for the development history; AI-assisted commits carry an OpenCode co-author trailer). A verified
-bundle for submission can be produced from the repository root with:
-
-```bash
-git bundle create Rishabh-Kumar.bundle --all
-git bundle verify Rishabh-Kumar.bundle
-```
+for the development history; AI-assisted commits carry an OpenCode co-author trailer). 
