@@ -18,7 +18,8 @@ import {
 
 const TABS = [
   { id: 'all', label: 'All' },
-  { id: 'confirmed', label: 'Confirmed' },
+  { id: 'upcoming', label: 'Upcoming' },
+  { id: 'past', label: 'Past' },
   { id: 'cancelled', label: 'Cancelled' },
 ];
 
@@ -168,11 +169,12 @@ export function BookingsPage() {
   const stats = useMemo(() => {
     const confirmed = bookings.filter((booking) => booking.status === 'confirmed');
     const upcoming = confirmed.filter((booking) => !isStarted(booking.event.dateTime));
+    const past = confirmed.filter((booking) => isStarted(booking.event.dateTime));
     return {
       upcoming: upcoming.length,
+      past: past.length,
       tickets: confirmed.reduce((sum, booking) => sum + booking.tickets, 0),
       spend: confirmed.reduce((sum, booking) => sum + Number(booking.totalPrice), 0),
-      confirmed: confirmed.length,
       cancelled: bookings.length - confirmed.length,
     };
   }, [bookings]);
@@ -180,16 +182,20 @@ export function BookingsPage() {
   const counts = useMemo(
     () => ({
       all: bookings.length,
-      confirmed: stats.confirmed,
+      upcoming: stats.upcoming,
+      past: stats.past,
       cancelled: stats.cancelled,
     }),
-    [bookings.length, stats.confirmed, stats.cancelled],
+    [bookings.length, stats.upcoming, stats.past, stats.cancelled],
   );
 
   const visible = useMemo(() => {
     const term = search.trim().toLowerCase();
     return bookings.filter((booking) => {
-      if (tab !== 'all' && booking.status !== tab) return false;
+      const started = isStarted(booking.event.dateTime);
+      if (tab === 'upcoming' && (booking.status !== 'confirmed' || started)) return false;
+      if (tab === 'past' && (booking.status !== 'confirmed' || !started)) return false;
+      if (tab === 'cancelled' && booking.status !== 'cancelled') return false;
       if (!term) return true;
       return (
         booking.event.name.toLowerCase().includes(term) ||
@@ -225,6 +231,17 @@ export function BookingsPage() {
   }
 
   const hasViewFilter = tab !== 'all' || search.trim() !== '';
+  const emptyDescription = search.trim()
+    ? 'Adjust your search or selected tab to find another reservation.'
+    : tab === 'upcoming'
+      ? 'Confirmed reservations for future events will appear here.'
+      : tab === 'past'
+        ? 'Confirmed reservations for events that have started will appear here.'
+        : tab === 'cancelled'
+          ? 'Bookings you cancel will remain here with their cancellation date.'
+          : hasViewFilter
+            ? 'Choose another tab to see your other reservations.'
+            : 'Your first great night is one click away. Browse events and reserve a seat in seconds.';
 
   return (
     <div className="space-y-7">
@@ -354,11 +371,7 @@ export function BookingsPage() {
         <EmptyState
           icon={hasViewFilter ? 'search' : 'ticket'}
           title={hasViewFilter ? 'Nothing in this view' : 'No bookings yet'}
-          description={
-            hasViewFilter
-              ? 'Adjust the status tab or search term to see your other reservations.'
-              : 'Your first great night is one click away. Browse events and reserve a seat in seconds.'
-          }
+          description={emptyDescription}
           action={
             hasViewFilter ? (
               <button type="button" onClick={resetView} className="btn-primary">
