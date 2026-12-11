@@ -77,6 +77,7 @@ export const api = {
     list: (token, signal) => request('/events', { token, signal }),
     search: (params, token, signal) =>
       request(`/events/search${queryString(params)}`, { token, signal }),
+    adminStats: (token, signal) => request('/events/admin/stats', { token, signal }),
     create: (payload, token) => request('/events', { method: 'POST', body: payload, token }),
     update: (id, payload, token) =>
       request(`/events/${id}`, { method: 'PUT', body: payload, token }),

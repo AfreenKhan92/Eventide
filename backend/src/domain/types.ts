@@ -88,6 +88,30 @@ export interface BookingDto {
   cancelledAt?: string;
 }
 
+export interface AdminDashboardStats {
+  summary: {
+    totalEvents: number;
+    totalBookings: number;
+    confirmedBookings: number;
+    cancelledBookings: number;
+    confirmedTickets: number;
+    availableSeats: number;
+    capacity: number;
+  };
+  eventStats: Array<{
+    eventId: string;
+    eventCode: string;
+    name: string;
+    dateTime: string;
+    seatsAvailable: number;
+    capacity: number;
+    totalBookings: number;
+    confirmedBookings: number;
+    cancelledBookings: number;
+    confirmedTickets: number;
+  }>;
+}
+
 export interface AuthResult {
   token: string;
   user: UserDto;

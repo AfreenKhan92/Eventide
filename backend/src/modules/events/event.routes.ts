@@ -23,6 +23,7 @@ export function createEventRouter(controller: EventController, users: UserReposi
 
   router.get('/', controller.list);
   router.get('/search', validateQuery(searchQuerySchema), controller.search);
+  router.get('/admin/stats', requireAdmin, controller.adminStats);
 
   router.post('/', requireAdmin, validateBody(createEventSchema), controller.create);
   router.put(

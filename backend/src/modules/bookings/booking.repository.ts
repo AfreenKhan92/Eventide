@@ -16,6 +16,14 @@ export interface CreateBookingData {
   idempotencyHash?: string;
 }
 
+export interface EventBookingSummary {
+  eventId: string;
+  totalBookings: number;
+  confirmedBookings: number;
+  cancelledBookings: number;
+  confirmedTickets: number;
+}
+
 export interface BookingRepository {
   create(data: CreateBookingData, session: ClientSession): Promise<BookingRecord>;
   findById(id: string, session?: ClientSession): Promise<BookingRecord | null>;
@@ -28,6 +36,7 @@ export interface BookingRepository {
     session: ClientSession,
   ): Promise<BookingRecord | null>;
   sumConfirmedTickets(eventId: string, session?: ClientSession): Promise<number>;
+  summarizeByEvent(): Promise<EventBookingSummary[]>;
 }
 
 type BookingLean = BookingFields & { _id: Types.ObjectId };
@@ -114,5 +123,39 @@ export class MongooseBookingRepository implements BookingRepository {
     if (session) aggregate.session(session);
     const rows = await aggregate.exec();
     return rows[0]?.tickets ?? 0;
+  }
+
+  async summarizeByEvent(): Promise<EventBookingSummary[]> {
+    const rows = await BookingModel.aggregate<{
+      _id: Types.ObjectId;
+      totalBookings: number;
+      confirmedBookings: number;
+      cancelledBookings: number;
+      confirmedTickets: number;
+    }>([
+      {
+        $group: {
+          _id: '$event',
+          totalBookings: { $sum: 1 },
+          confirmedBookings: {
+            $sum: { $cond: [{ $eq: ['$status', 'confirmed'] }, 1, 0] },
+          },
+          cancelledBookings: {
+            $sum: { $cond: [{ $eq: ['$status', 'cancelled'] }, 1, 0] },
+          },
+          confirmedTickets: {
+            $sum: { $cond: [{ $eq: ['$status', 'confirmed'] }, '$tickets', 0] },
+          },
+        },
+      },
+    ]).exec();
+
+    return rows.map((row) => ({
+      eventId: row._id.toString(),
+      totalBookings: row.totalBookings,
+      confirmedBookings: row.confirmedBookings,
+      cancelledBookings: row.cancelledBookings,
+      confirmedTickets: row.confirmedTickets,
+    }));
   }
 }

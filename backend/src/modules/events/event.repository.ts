@@ -19,6 +19,7 @@ export interface EventRepository {
   create(data: CreateEventData): Promise<EventRecord>;
   findById(id: string, session?: ClientSession): Promise<EventRecord | null>;
   findByCode(eventCode: string, session?: ClientSession): Promise<EventRecord | null>;
+  findAll(): Promise<EventRecord[]>;
   findUpcoming(now: Date): Promise<EventRecord[]>;
   search(filter: FilterQuery<EventDoc>): Promise<EventRecord[]>;
   updateById(
@@ -73,6 +74,14 @@ export class MongooseEventRepository implements EventRepository {
     if (session) query.session(session);
     const doc = await query.lean<EventLean>().exec();
     return doc ? toEventRecord(doc) : null;
+  }
+
+  async findAll(): Promise<EventRecord[]> {
+    const docs = await EventModel.find({})
+      .sort({ dateTime: 1, _id: 1 })
+      .lean<EventLean[]>()
+      .exec();
+    return docs.map(toEventRecord);
   }
 
   async findUpcoming(now: Date): Promise<EventRecord[]> {

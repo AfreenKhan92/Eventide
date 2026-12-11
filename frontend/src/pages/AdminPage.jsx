@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { api, errorMessage } from '../api/client';
 import { AddSeatsModal } from '../components/AddSeatsModal';
 import { CategoryBadge } from '../components/Badge';
@@ -38,7 +38,7 @@ function AdminStat({ icon, label, value, hint, tone }) {
   );
 }
 
-function AdminEventRow({ event, onEdit, onAddSeats, onDelete }) {
+function AdminEventRow({ event, bookingStats, onEdit, onAddSeats, onDelete }) {
   const started = isStarted(event.dateTime);
   const soldOut = isSoldOut(event);
   const sold = seatsSold(event);
@@ -83,7 +83,7 @@ function AdminEventRow({ event, onEdit, onAddSeats, onDelete }) {
           </p>
         </div>
 
-        <div className="grid shrink-0 grid-cols-3 gap-4 rounded-2xl border border-white/5 bg-white/[0.025] p-3 sm:gap-6 sm:px-5 xl:w-[330px]">
+        <div className="grid shrink-0 grid-cols-2 gap-3 rounded-2xl border border-white/5 bg-white/[0.025] p-3 sm:grid-cols-4 sm:gap-5 sm:px-5 xl:w-[420px]">
           <div>
             <p className="text-[10px] font-semibold uppercase tracking-[0.12em] text-mist-500">
               Price
@@ -111,6 +111,17 @@ function AdminEventRow({ event, onEdit, onAddSeats, onDelete }) {
               }`}
             >
               {event.seatsAvailable}
+            </p>
+          </div>
+          <div>
+            <p className="text-[10px] font-semibold uppercase tracking-[0.12em] text-mist-500">
+              Bookings
+            </p>
+            <p className="mt-1 font-display text-sm font-bold text-mist-50">
+              {bookingStats ? bookingStats.totalBookings.toLocaleString() : '—'}
+            </p>
+            <p className="mt-0.5 text-[10px] text-mist-500">
+              {bookingStats ? `${bookingStats.cancelledBookings} cancelled` : 'Statistics unavailable'}
             </p>
           </div>
         </div>
@@ -162,14 +173,43 @@ export function AdminPage() {
     knownCategories,
     loading,
     error,
-    refresh,
+    refresh: refreshEvents,
   } = useEventSearch({ token, isAdmin: true, includePastDefault: true });
 
+  const [dashboard, setDashboard] = useState(null);
+  const [dashboardLoading, setDashboardLoading] = useState(true);
+  const [dashboardError, setDashboardError] = useState(null);
+  const [dashboardReloadKey, setDashboardReloadKey] = useState(0);
   const [formOpen, setFormOpen] = useState(false);
   const [editTarget, setEditTarget] = useState(null);
   const [seatsTarget, setSeatsTarget] = useState(null);
   const [deleteTarget, setDeleteTarget] = useState(null);
   const [deleting, setDeleting] = useState(false);
+
+  useEffect(() => {
+    if (!token) return undefined;
+    const controller = new AbortController();
+    setDashboardLoading(true);
+    setDashboardError(null);
+
+    api.events
+      .adminStats(token, controller.signal)
+      .then((data) => setDashboard(data))
+      .catch((requestError) => {
+        if (requestError.name === 'AbortError') return;
+        setDashboardError(errorMessage(requestError));
+      })
+      .finally(() => {
+        if (!controller.signal.aborted) setDashboardLoading(false);
+      });
+
+    return () => controller.abort();
+  }, [token, dashboardReloadKey]);
+
+  function refreshAll() {
+    refreshEvents();
+    setDashboardReloadKey((key) => key + 1);
+  }
 
   const stats = useMemo(() => {
     const booked = events.reduce((sum, event) => sum + seatsSold(event), 0);
@@ -185,6 +225,11 @@ export function AdminPage() {
       utilisation: capacity === 0 ? 0 : Math.round((booked / capacity) * 100),
     };
   }, [events]);
+
+  const bookingStatsByEvent = useMemo(
+    () => new Map((dashboard?.eventStats ?? []).map((item) => [item.eventId, item])),
+    [dashboard],
+  );
 
   const ordered = useMemo(() => {
     return [...events].sort((a, b) => {
@@ -224,7 +269,7 @@ export function AdminPage() {
       await api.events.remove(deleteTarget.id, token);
       push(`“${deleteTarget.name}” was deleted.`, 'success');
       setDeleteTarget(null);
-      refresh();
+      refreshAll();
     } catch (requestError) {
       push(errorMessage(requestError), 'error');
     } finally {
@@ -248,8 +293,16 @@ export function AdminPage() {
           </p>
         </div>
         <div className="flex items-center gap-2">
-          <button type="button" className="btn-secondary" onClick={refresh} disabled={loading}>
-            <Icon name="refresh" className={`h-4 w-4 ${loading ? 'animate-spin' : ''}`} />
+          <button
+            type="button"
+            className="btn-secondary"
+            onClick={refreshAll}
+            disabled={loading || dashboardLoading}
+          >
+            <Icon
+              name="refresh"
+              className={`h-4 w-4 ${loading || dashboardLoading ? 'animate-spin' : ''}`}
+            />
             Refresh
           </button>
           <button type="button" className="btn-primary" onClick={openCreate}>
@@ -259,7 +312,10 @@ export function AdminPage() {
         </div>
       </header>
 
-      <section className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4" aria-label="Catalogue summary">
+      <section
+        className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4 2xl:grid-cols-7"
+        aria-label="Catalogue summary"
+      >
         <AdminStat
           icon="calendar"
           label="Events"
@@ -273,6 +329,45 @@ export function AdminPage() {
           value={stats.sold.toLocaleString()}
           hint={`${stats.utilisation}% of ${stats.capacity.toLocaleString()} capacity`}
           tone="bg-aqua-400/10 text-aqua-300"
+        />
+        <AdminStat
+          icon="ticket"
+          label="Total bookings"
+          value={dashboard?.summary.totalBookings.toLocaleString() ?? (dashboardLoading ? '…' : '—')}
+          hint={
+            dashboard
+              ? `${dashboard.summary.confirmedBookings.toLocaleString()} confirmed`
+              : dashboardLoading
+                ? 'Loading statistics…'
+                : 'Statistics unavailable'
+          }
+          tone="bg-violet-400/10 text-violet-300"
+        />
+        <AdminStat
+          icon="alert"
+          label="Cancelled bookings"
+          value={dashboard?.summary.cancelledBookings.toLocaleString() ?? (dashboardLoading ? '…' : '—')}
+          hint={
+            dashboard
+              ? 'across all events'
+              : dashboardLoading
+                ? 'Loading statistics…'
+                : 'Statistics unavailable'
+          }
+          tone="bg-coral-400/10 text-coral-300"
+        />
+        <AdminStat
+          icon="seat"
+          label="Available seats"
+          value={dashboard?.summary.availableSeats.toLocaleString() ?? (dashboardLoading ? '…' : '—')}
+          hint={
+            dashboard
+              ? `of ${dashboard.summary.capacity.toLocaleString()} total capacity`
+              : dashboardLoading
+                ? 'Loading statistics…'
+                : 'Statistics unavailable'
+          }
+          tone="bg-lime-400/10 text-lime-300"
         />
         <AdminStat
           icon="users"
@@ -289,6 +384,22 @@ export function AdminPage() {
           tone="bg-coral-400/10 text-coral-300"
         />
       </section>
+
+      {dashboardError && (
+        <div
+          className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-coral-400/25 bg-coral-400/10 px-4 py-3 text-sm text-coral-300"
+          role="alert"
+        >
+          <span className="flex items-center gap-2">
+            <Icon name="alert" className="h-4 w-4 shrink-0" />
+            Dashboard statistics: {dashboardError}
+          </span>
+          <button type="button" onClick={refreshAll} className="btn-ghost text-coral-200">
+            <Icon name="refresh" className="h-4 w-4" />
+            Retry
+          </button>
+        </div>
+      )}
 
       <SearchFilters
         value={filters}
@@ -320,7 +431,7 @@ export function AdminPage() {
             <Icon name="alert" className="h-4 w-4 shrink-0" />
             {error}
           </span>
-          <button type="button" onClick={refresh} className="btn-ghost text-coral-200">
+          <button type="button" onClick={refreshAll} className="btn-ghost text-coral-200">
             <Icon name="refresh" className="h-4 w-4" />
             Try again
           </button>
@@ -360,6 +471,7 @@ export function AdminPage() {
             <AdminEventRow
               key={event.id}
               event={event}
+              bookingStats={bookingStatsByEvent.get(event.id)}
               onEdit={openEdit}
               onAddSeats={setSeatsTarget}
               onDelete={setDeleteTarget}
@@ -375,7 +487,7 @@ export function AdminPage() {
           onClose={() => setFormOpen(false)}
           onSaved={() => {
             setFormOpen(false);
-            refresh();
+            refreshAll();
           }}
         />
       )}
@@ -387,7 +499,7 @@ export function AdminPage() {
           onClose={() => setSeatsTarget(null)}
           onSaved={() => {
             setSeatsTarget(null);
-            refresh();
+            refreshAll();
           }}
         />
       )}

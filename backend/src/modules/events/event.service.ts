@@ -5,7 +5,7 @@ import { decimalToCents, MAX_SEATS } from '../../domain/money';
 import { normalizeCategory, normalizeEventCode } from '../../domain/normalize';
 import { buildEventSearchFilter } from '../../domain/search';
 import { isUpcoming } from '../../domain/time';
-import type { EventDto, EventRecord } from '../../domain/types';
+import type { AdminDashboardStats, EventDto, EventRecord } from '../../domain/types';
 import { AppError, badRequest, conflict, notFound } from '../../errors/AppError';
 import { toEventDto } from '../../utils/dto';
 import type { CreateEventInput, SearchQueryInput, UpdateEventInput } from './event.schemas';
@@ -42,6 +42,47 @@ export class EventService {
   async listUpcoming(): Promise<EventDto[]> {
     const events = await this.events.findUpcoming(this.clock.now());
     return events.map(toEventDto);
+  }
+
+  async adminStats(): Promise<AdminDashboardStats> {
+    const [events, bookingSummaries] = await Promise.all([
+      this.events.findAll(),
+      this.bookings.summarizeByEvent(),
+    ]);
+    const bookingsByEvent = new Map(bookingSummaries.map((summary) => [summary.eventId, summary]));
+    const totals = bookingSummaries.reduce(
+      (summary, current) => ({
+        totalBookings: summary.totalBookings + current.totalBookings,
+        confirmedBookings: summary.confirmedBookings + current.confirmedBookings,
+        cancelledBookings: summary.cancelledBookings + current.cancelledBookings,
+        confirmedTickets: summary.confirmedTickets + current.confirmedTickets,
+      }),
+      { totalBookings: 0, confirmedBookings: 0, cancelledBookings: 0, confirmedTickets: 0 },
+    );
+
+    return {
+      summary: {
+        totalEvents: events.length,
+        ...totals,
+        availableSeats: events.reduce((sum, event) => sum + event.seatsAvailable, 0),
+        capacity: events.reduce((sum, event) => sum + event.capacity, 0),
+      },
+      eventStats: events.map((event) => {
+        const stats = bookingsByEvent.get(event.id);
+        return {
+          eventId: event.id,
+          eventCode: event.eventCode,
+          name: event.name,
+          dateTime: event.dateTime.toISOString(),
+          seatsAvailable: event.seatsAvailable,
+          capacity: event.capacity,
+          totalBookings: stats?.totalBookings ?? 0,
+          confirmedBookings: stats?.confirmedBookings ?? 0,
+          cancelledBookings: stats?.cancelledBookings ?? 0,
+          confirmedTickets: stats?.confirmedTickets ?? 0,
+        };
+      }),
+    };
   }
 
   async search(input: SearchQueryInput, isAdmin: boolean): Promise<EventDto[]> {

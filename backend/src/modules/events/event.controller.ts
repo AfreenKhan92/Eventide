@@ -34,6 +34,11 @@ export class EventController {
     res.status(200).json(events);
   });
 
+  adminStats = asyncHandler(async (_req: Request, res: Response) => {
+    const stats = await this.events.adminStats();
+    res.status(200).json(stats);
+  });
+
   search = asyncHandler(async (req: Request, res: Response) => {
     const query = getValidatedQuery<SearchQueryInput>(req);
     const events = await this.events.search(query, req.user?.role === 'admin');
